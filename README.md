@@ -18,9 +18,9 @@ Credits:
 - Music: [YouTube](https://www.youtube.com/watch?v=QRm_STaLsFs)
 - Sounds: [Pixabay](https://pixabay.com/utm_source=link_attribution&utm_medium=referral&utm_campaign=music&utm_content=36030)
 
-You can play the game here: [Play Cave-Run on itch.io](https://prism10.itch.io/cave-run)
+You can play the game here: [Play Cave Run on itch.io](https://prism10.itch.io/cave-run)
 
-To ensure the best experience, we recommend playing the game in Google Chrome and disabling any content blockers
+To ensure the best experience, we recommend playing the game in Google Chrome and disabling any content blockers.
 
 **Collaborators:**
 - Priyam Awasthi: Lead Programmer / Game Developer
