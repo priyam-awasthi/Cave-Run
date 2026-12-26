@@ -1,29 +1,27 @@
-# Cave-Run
-Cave Run is a 2-player cooperative puzzle-platformer where players solve puzzles and collect gems to escape a mysterious cave. 
+# Cave Run
 
-Players:
-- Bob: Rookie adventurer
-- Joe: Experienced guide
+Two players share one keyboard to help Bob and Joe escape a cave. Collect the gems and reach the exit together. One player can hold down a switch while the other passes a moving wall.
 
-Controls:
-- Bob: W - Jump, A - Move Left, D - Move Right
-- Joe: Up Arrow - Jump, Left Arrow - Move Left, Right Arrow - Move Right
+[Play on itch.io](https://prism10.itch.io/cave-run) · [Sneak Peek Video](https://drive.google.com/file/d/14DsrMmp1MrLXrZCsmb4fzrmh1yki1DLG/view?usp=sharing) · [View the TSA design portfolio](TSA%20Portfolio%20-%20Cave%20Run.pdf)
 
-Objective: Collect all gems and reach the exit together.
-Story: Bob and Joe explore a cave near their home, get trapped, and must work together to escape.
+## How to play
 
-Media: [Sneak Peek Video](https://drive.google.com/file/d/14DsrMmp1MrLXrZCsmb4fzrmh1yki1DLG/view?usp=sharing)
+| Controls | Left | Right | Jump |
+| --- | --- | --- | --- |
+| Letter keys | A | D | W |
+| Arrow keys | ← | → | ↑ |
 
-Credits:
+[![Cave Run in-game instructions](images/howtoplay.png)](https://prism10.itch.io/cave-run)
+
+## Programming
+
+I led development in Python and Pygame. In [main.py](main.py), each player handles movement and animation independently. Platforms check for collisions, buttons track whether a player is standing on them, and moving walls respond to their linked buttons. Gem collection and the exit give the two players a shared objective.
+
+## Team
+
+Priyam Awasthi led programming and game development. Patrick Kilkoyne designed the sprites and graphics for the 2022–2023 TSA Video Game Design competition.
+
+## Audio credits
+
 - Music: [YouTube](https://www.youtube.com/watch?v=QRm_STaLsFs)
 - Sounds: [Pixabay](https://pixabay.com/utm_source=link_attribution&utm_medium=referral&utm_campaign=music&utm_content=36030)
-
-You can play the game here: [Play Cave Run on itch.io](https://prism10.itch.io/cave-run)
-
-To ensure the best experience, we recommend playing the game in Google Chrome and disabling any content blockers.
-
-**Collaborators:**
-- Priyam Awasthi: Lead Programmer / Game Developer
-- Patrick Kilkoyne: Sprite and Graphic Designer
-
-TSA Video Game Design 2022-2023
